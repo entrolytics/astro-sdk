@@ -5,6 +5,8 @@ All notable changes to this project are documented in this file. The format foll
 
 ## [Unreleased]
 
+## [4.0.0] - 2026-11-28
+
 ### Breaking
 
 - `clientKey` is a required option of the integration, read from `PUBLIC_ENTROLYTICS_CLIENT_KEY`
@@ -42,6 +44,7 @@ All notable changes to this project are documented in this file. The format foll
 - Built and tested against Astro 7.4; dependencies updated to their latest releases and the
   toolchain moved to tsdown, the oxc tools and pnpm 12.23.
 
-[Unreleased]: https://github.com/entrolytics/astro-sdk/compare/v3.0.3...HEAD
+[Unreleased]: https://github.com/entrolytics/astro-sdk/compare/v4.0.0...HEAD
+[4.0.0]: https://github.com/entrolytics/astro-sdk/compare/v3.0.3...v4.0.0
 [3.0.3]: https://github.com/entrolytics/astro-sdk/compare/v3.0.2...v3.0.3
 [3.0.2]: https://github.com/entrolytics/astro-sdk/releases/tag/v3.0.2
