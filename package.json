@@ -57,7 +57,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@entrolytics/shared": "^3.2.1"
+    "@entrolytics/shared": "^3.2.2"
   },
   "devDependencies": {
     "astro": "^7.4.13",
