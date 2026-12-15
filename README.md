@@ -172,7 +172,7 @@ For tracking custom events in your Astro components:
     if (window.entrolytics) {
       window.entrolytics.track('button_click', {
         button_id: 'hero-cta',
-        page: window.location.pathname
+        page: window.location.pathname,
       });
     }
   });
